@@ -37,11 +37,11 @@ const tweetsArray = [
   },
 ];
 
-function App() {
-
-  const tweetsArrayid = tweetsArray.map((tweet) => {
+const tweetsArrayid = tweetsArray.map((tweet) => {
     return {...tweet, id: crypto.randomUUID()}
   })
+
+function App() {
 
   return (
     <div className="App">
